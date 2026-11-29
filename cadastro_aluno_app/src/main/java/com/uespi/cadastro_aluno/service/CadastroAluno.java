@@ -8,11 +8,6 @@ import java.util.NoSuchElementException;
 public class CadastroAluno implements AlunoDAO{
 
     @Override
-    public List getTodosEstudantes(List<Aluno> l) {
-        return l;
-    }
-
-    @Override
     public List removerAluno(List<Aluno> l, Aluno a) {
         l.remove(a);
         return l;

@@ -4,7 +4,6 @@ import com.uespi.cadastro_aluno.model.Aluno;
 import java.util.List;
 
 public interface AlunoDAO {
-    List getTodosEstudantes(List<Aluno> l);
 
     boolean addEstudante(List<Aluno> l, Aluno a);
 
